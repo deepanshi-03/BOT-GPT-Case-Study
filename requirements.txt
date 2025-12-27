@@ -1,0 +1,8 @@
+fastapi
+pydantic
+uvicorn
+transformers 
+PyPDF2
+psycopg2-binary
+torch
+python-multipart
